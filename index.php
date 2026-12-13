@@ -6,6 +6,7 @@ $daftarMenu = [
     new Menu("Nasi Goreng", 15000),
     new Menu("Mie Ayam", 12000),
     new Menu("Es Teh", 5000),
+    new Menu("Ayam Geprek", 18000),
 ];
 
 function rupiah($angka) {
